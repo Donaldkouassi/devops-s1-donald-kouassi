@@ -54,6 +54,7 @@ Un changement est terminé lorsque :
 
 - [ ] Il est réalisé sur une branche dédiée, nommée selon la convention.
 - [ ] Ses commits sont atomiques avec des messages explicites.
+- [ ] Les vérifications et tests applicables ont été effectués avant la fusion.
 - [ ] Il a été relu et validé par au moins une personne.
 - [ ] Il est fusionné dans `main` (fusion `--no-ff`) et `main` est publiée sur le dépôt central.
 - [ ] Un clone neuf du dépôt central restitue les fichiers et l'historique.
