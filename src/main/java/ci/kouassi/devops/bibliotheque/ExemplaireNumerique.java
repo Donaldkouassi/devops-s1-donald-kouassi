@@ -17,7 +17,7 @@ public class ExemplaireNumerique {
     }
 
     public boolean emprunter(String lecteur) {
-        if (lecteur == null || lecteur.isBlank()) {
+        if (lecteur == null || lecteur.isBlank() || !estDisponible()) {
             return false;
         }
 
