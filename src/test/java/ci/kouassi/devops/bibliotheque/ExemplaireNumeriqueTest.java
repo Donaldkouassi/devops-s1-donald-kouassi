@@ -20,4 +20,13 @@ class ExemplaireNumeriqueTest {
         assertTrue(exemplaire.rendre("Awa"), "Awa doit pouvoir rendre son livre");
         assertTrue(exemplaire.emprunter("Donald"), "Donald peut ensuite emprunter le livre");
     }
+
+    @Test
+    void unNomVideLaisseLeLivreDisponible() {
+        Livre livre = new Livre("PROBA-001", "Introduction aux probabilités", "Auteur du TP");
+        ExemplaireNumerique exemplaire = new ExemplaireNumerique(livre);
+
+        assertFalse(exemplaire.emprunter("   "));
+        assertTrue(exemplaire.estDisponible());
+    }
 }
